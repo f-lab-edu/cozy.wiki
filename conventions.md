@@ -1,5 +1,3 @@
-# 🐹  Cozy conventions
-
 ## java code
 * google java convention을 따를 것.
   * [google java convention](https://google.github.io/styleguide/javaguide.html)

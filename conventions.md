@@ -38,6 +38,10 @@
   * gradle에 jacoco 적용
     * [https://techblog.woowahan.com/2661/](https://techblog.woowahan.com/2661/)
 * test coverage가 branch 기준 **70%** 보다 낮을 시 빌드 실패.
+### codecov
+  * Code Coverage를 측정 및 visualize하는 도구
+    * [codecov](https://about.codecov.io/)
+    * [https://dublin-java.tistory.com/65](https://dublin-java.tistory.com/65)
 
 ## sementic versioning
 * 프로젝트 versioning 시 sementic versioning을 따를 것

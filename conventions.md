@@ -18,11 +18,12 @@
 * 단, 기본적인 어노테이션은 제외
   * @Override, @Configuration, @RestController, @Service, @Repository 등
 
-## git branching 전략
+## git
+### git branching 전략
 * github flow를 따를 것.
   * [github flow](https://guides.github.com/introduction/flow)
 
-## git commit message
+### git commit message
 * angular commit message를 따를 것.
   * [angular commit message](https://github.com/angular/angular/blob/22b96b9/CONTRIBUTING.md#type)
 * commit message 강제

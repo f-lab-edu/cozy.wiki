@@ -1,9 +1,14 @@
 ## java code
+### google java convention
 * google java convention을 따를 것.
   * [google java convention](https://google.github.io/styleguide/javaguide.html)
 * 인텔리제이에 적용
   * [https://toma0912.tistory.com/93](https://toma0912.tistory.com/93)
   * [https://github.com/google/styleguide/blob/gh-pages/intellij-java-google-style.xml](https://github.com/google/styleguide/blob/gh-pages/intellij-java-google-style.xml)
+
+### 객체지향 생활체조
+  * 객체지향 생활체조 원칙 중 다음 3가지 원칙을 따를 것.
+  * [https://jamie95.tistory.com/99](https://jamie95.tistory.com/99)
 
 ## git branching 전략
 * github flow를 따를 것.

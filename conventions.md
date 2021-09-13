@@ -33,6 +33,7 @@
   * 개발자 편의성을 위해 java api 프로젝트에서 package.json을 의존하는 방식 선택.
 
 ## test coverage
+### jacoco
 * jacoco 플러그인을 사용하여 test coverage를 작성을 자동화 할 것.
   * [jacoco](https://docs.gradle.org/current/userguide/jacoco_plugin.html)
   * gradle에 jacoco 적용

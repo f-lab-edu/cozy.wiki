@@ -7,8 +7,13 @@
   * [https://github.com/google/styleguide/blob/gh-pages/intellij-java-google-style.xml](https://github.com/google/styleguide/blob/gh-pages/intellij-java-google-style.xml)
 
 ### 객체지향 생활체조
-  * 객체지향 생활체조 원칙 중 다음 3가지 원칙을 따를 것.
-  * [https://jamie95.tistory.com/99](https://jamie95.tistory.com/99)
+* 객체지향 생활체조 원칙 중 다음 3가지 원칙을 따를 것.
+* [https://jamie95.tistory.com/99](https://jamie95.tistory.com/99)
+
+### 어노테이션 사용 시
+* 코드 상에 해당 어노테이션의 동작방식에 대한 주석을 추가할 것.
+* 단, 기본적인 어노테이션은 제외
+  * @Override, @Configuration, @RestController, @Service, @Repository 등
 
 ## git branching 전략
 * github flow를 따를 것.
@@ -22,11 +27,6 @@
     * [husky](https://typicode.github.io/husky/#/)
     * [https://library.gabia.com/contents/8492/](https://library.gabia.com/contents/8492/)
   * 개발자 편의성을 위해 java api 프로젝트에서 package.json을 의존하는 방식 선택.
-
-## 어노테이션 사용 시
-* 코드 상에 해당 어노테이션의 동작방식에 대한 주석을 추가할 것.
-* 단, 기본적인 어노테이션은 제외
-  * @Override, @Configuration, @RestController, @Service, @Repository 등
 
 ## test coverage
 * jacoco 플러그인을 사용하여 test coverage를 작성을 자동화 할 것.

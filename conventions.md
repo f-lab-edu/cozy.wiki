@@ -33,11 +33,11 @@
   * 개발자 편의성을 위해 java api 프로젝트에서 package.json을 의존하는 방식 선택.
 * Issue 작성 시, issue template 따를 것.
   * bug_report
-    * https://github.com/f-lab-edu/cozy/blob/initial-settings/.github/ISSUE_TEMPLATE/bug_report.md
+    * [bug_report issue template](https://github.com/f-lab-edu/cozy/blob/initial-settings/.github/ISSUE_TEMPLATE/bug_report.md)
   * feature_request
-    * https://github.com/f-lab-edu/cozy/blob/initial-settings/.github/ISSUE_TEMPLATE/feature_request.md
+    * [feature_request issue template](https://github.com/f-lab-edu/cozy/blob/initial-settings/.github/ISSUE_TEMPLATE/feature_request.md)
 * PR 작성 시, PR template 따를 것.
-  * https://github.com/f-lab-edu/cozy/blob/initial-settings/.github/pull_request_template.md
+  * [PR template](https://github.com/f-lab-edu/cozy/blob/initial-settings/.github/pull_request_template.md)
 
 ## test coverage
 ### jacoco

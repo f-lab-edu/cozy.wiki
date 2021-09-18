@@ -32,7 +32,7 @@
     * [https://library.gabia.com/contents/8492/](https://library.gabia.com/contents/8492/)
   * 개발자 편의성을 위해 java api 프로젝트에서 package.json을 의존하는 방식 선택.
 
-### git issue convention
+### git issue
 * Issue 작성 시, issue template 따를 것.
   * bug_report
     * [bug_report issue template](https://github.com/f-lab-edu/cozy/blob/initial-settings/.github/ISSUE_TEMPLATE/bug_report.md)
@@ -40,7 +40,7 @@
     * [feature_request issue template](https://github.com/f-lab-edu/cozy/blob/initial-settings/.github/ISSUE_TEMPLATE/feature_request.md)
 
 
-### git PR convention
+### git PR
 * PR 작성 시, PR template 따를 것.
   * [PR template](https://github.com/f-lab-edu/cozy/blob/initial-settings/.github/pull_request_template.md)
 * PR은 나를 제외한 2명(전원)의 Approve가 있어야 main 브랜치로의 merge가 가능.

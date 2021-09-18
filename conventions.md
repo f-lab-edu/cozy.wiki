@@ -39,6 +39,9 @@
 * PR 작성 시, PR template 따를 것.
   * [PR template](https://github.com/f-lab-edu/cozy/blob/initial-settings/.github/pull_request_template.md)
 
+### git PR 전략
+* PR은 나를 제외한 2명(전원)의 Approve가 있어야 main 브랜치로의 merge가 가능.
+
 ## test coverage
 ### jacoco
 * jacoco 플러그인을 사용하여 test coverage를 작성을 자동화 할 것.

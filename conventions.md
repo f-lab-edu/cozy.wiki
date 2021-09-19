@@ -44,6 +44,7 @@
 * PR 작성 시, PR template 따를 것.
   * [PR template](https://github.com/f-lab-edu/cozy/blob/initial-settings/.github/pull_request_template.md)
 * PR은 나를 제외한 2명(전원)의 Approve가 있어야 main 브랜치로의 merge가 가능.
+* 모든 conversation이 resolve 되어야 merge가 가능
 
 
 ## test coverage

@@ -4,6 +4,7 @@
   * [google java convention](https://google.github.io/styleguide/javaguide.html)
 * 인텔리제이에 적용
   * [https://toma0912.tistory.com/93](https://toma0912.tistory.com/93)
+  * [https://velog.io/@injoon2019/IntelliJ%EC%97%90-Google-Java-Style-Guide-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0](https://velog.io/@injoon2019/IntelliJ%EC%97%90-Google-Java-Style-Guide-%EC%A0%81%EC%9A%A9%ED%95%98%EA%B8%B0)
   * [https://github.com/google/styleguide/blob/gh-pages/intellij-java-google-style.xml](https://github.com/google/styleguide/blob/gh-pages/intellij-java-google-style.xml)
 
 ### 객체지향 생활체조

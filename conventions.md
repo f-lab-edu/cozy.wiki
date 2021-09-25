@@ -19,6 +19,12 @@
 * 단, 기본적인 어노테이션은 제외
   * @Override, @Configuration, @RestController, @Service, @Repository 등
 
+### 디렉토리 구조
+* [https://github.com/jojoldu/freelec-springboot2-webservice/tree/master/src/main/java/com/jojoldu/book/springboot](https://github.com/jojoldu/freelec-springboot2-webservice/tree/master/src/main/java/com/jojoldu/book/springboot)
+  * 여기서 web 디렉토리는 api으로 변경
+* 추후에 DDD를 적용할 기회가 있다면
+  * [https://github.com/cheese10yun/spring-guide/blob/master/docs/directory-guide.md](https://github.com/cheese10yun/spring-guide/blob/master/docs/directory-guide.md)
+
 ## git
 ### git branching 전략
 * github flow를 따를 것.
